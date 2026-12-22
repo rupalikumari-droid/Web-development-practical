@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <img src="photo.jpg" alt="My Photo" class="profile-img">
+        <h2>Hello, I'm [Your Name]</h2>
+        <p>Web Development Student | Beginner Frontend Developer</p>
+        <button onclick="showMessage()">Click for a Message</button>
+        <p id="welcome-message"></p>
+    </section>
+
+    <section id="about" class="card">
+        <h2>About Me</h2>
+        <p>
+            Hi! My name is [Your Name]. I am a student passionate about web development,
+            designing clean websites, and learning new programming technologies.
+        </p>
+    </section>
+
+    <section id="education" class="card">
+        <h2>Education</h2>
+        <ul>
+            <li><strong>B.Tech / BCA in Computer Science</strong> - [Your College Name] (Year)</li>
+            <li><strong>12th Standard</strong> - [Your School Name] (Year)</li>
+            <li><strong>10th Standard</strong> - [Your School Name] (Year)</li>
+        </ul>
+    </section>
+
+    <section id="skills" class="card">
+        <h2>Skills</h2>
+        <div class="skills-list">
+            <span class="skill-badge">HTML5</span>
+            <span class="skill-badge">CSS3</span>
+            <span class="skill-badge">JavaScript</span>
+            <span class="skill-badge">Git &amp; GitHub</span>
+            <span class="skill-badge">VS Code</span>
+        </div>
+    </section>
+
+    <section id="projects" class="card">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <div class="project-box">
+                <h3>Introduction Page</h3>
+                <p>A basic personal webpage built using HTML lists, images, and links.</p>
+            </div>
+            <div class="project-box">
+                <h3>Student Registration Form</h3>
+                <p>An HTML form with inputs, radio buttons, dropdown, and a student table.</p>
+            </div>
+            <div class="project-box">
+                <h3>College Webpage</h3>
+                <p>A styled webpage with navigation hover effects and course boxes using CSS.</p>
+            </div>
+            <div class="project-box">
+                <h3>Simple Calculator</h3>
+                <p>An interactive calculator performing basic arithmetic using JavaScript.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="card">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+        <p>
+            <a href="https://github.com/your-username" target="_blank">GitHub</a> |
+            <a href="https://linkedin.com/in/your-username" target="_blank">LinkedIn</a>
+        </p>
+
+        <form onsubmit="handleContact(event)" class="contact-form">
+            <input type="text" id="sender-name" placeholder="Your Name" required>
+            <textarea id="sender-msg" rows="3" placeholder="Write a short message..." required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p id="contact-status"></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 [Your Name]. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
